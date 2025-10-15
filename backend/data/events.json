@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 2,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 3,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 4,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 5,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 6,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 7,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 8,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 9,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 10,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 11,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 12,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 13,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 14,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 15,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 16,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 17,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 18,
+    "type": "hurto a personas",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 19,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 20,
+    "type": "hurto a personas",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 21,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 22,
+    "type": "hurto a personas",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 23,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 24,
+    "type": "hurto a personas",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 25,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 26,
+    "type": "hurto a personas",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 27,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 28,
+    "type": "hurto a personas",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 29,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 30,
+    "type": "hurto a personas",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 31,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 32,
+    "type": "hurto a personas",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 33,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 34,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 35,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 36,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 37,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 38,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 39,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 40,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 41,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 42,
+    "type": "hurto a automotores",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 43,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 44,
+    "type": "hurto a automotores",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 45,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 46,
+    "type": "hurto a automotores",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 47,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 48,
+    "type": "hurto a automotores",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 49,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 50,
+    "type": "hurto a automotores",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 51,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 52,
+    "type": "hurto a automotores",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 53,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 54,
+    "type": "hurto a automotores",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 55,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 56,
+    "type": "hurto a automotores",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 57,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 58,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 59,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 60,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 61,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 62,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 63,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 64,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 65,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 66,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 67,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 68,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 69,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 70,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 71,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 72,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 73,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 74,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 75,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 76,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 77,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 78,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 79,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 80,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 81,
+    "type": "violencia intrafamiliar",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 82,
+    "type": "violencia intrafamiliar",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 83,
+    "type": "violencia intrafamiliar",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 84,
+    "type": "violencia intrafamiliar",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 85,
+    "type": "violencia intrafamiliar",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 86,
+    "type": "violencia intrafamiliar",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 87,
+    "type": "violencia intrafamiliar",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 88,
+    "type": "violencia intrafamiliar",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.676,
+    "lon": -74.141,
+    "localidad": "Fontibón",
+    "barrio": ""
+  },
+  {
+    "id": 89,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 90,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 91,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 92,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 93,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 94,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 95,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 96,
+    "type": "homicidio",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 97,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 98,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 99,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  },
+  {
+    "id": 100,
+    "type": "lesiones personales",
+    "datetime": "2025-08-01T00:00:00",
+    "lat": 4.574,
+    "lon": -74.158,
+    "localidad": "Ciudad Bolívar",
+    "barrio": ""
+  }
+]
